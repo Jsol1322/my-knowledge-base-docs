@@ -1,6 +1,6 @@
 # Japanese Mountain Roads
 Japan's mountain roads have played an important role in the country's transportation history because of its extensive mountain ranges and valleys. For centuries, mountain passes connected communities and provided routes for travelers, merchants, and regional trade. These roads were especially important in areas where the surrounding terrain made transportation difficult. As Japan modernized and automobile ownership increased, many mountain routes became accessible to motor vehicles. Their winding layouts, elevation changes, and surrounding landscapes eventually attracted automotive enthusiasts and tourists. Today, several Japanese mountain roads are recognized not only for their historical importance but also for their connection to touge driving culture and the country's automotive heritage.
-![Fukuoka Prefectural Road No. 300 near the wooded Kusazaki Peninsula, showing the relationship between Japanese roads and mountainous terrain.](./Mountains_on_Kusazaki_Peninsula_and_Fukuoka_Prefectural_Road_No.300.JPG)
+![Fukuoka Prefectural Road No. 300 near the wooded Kusazaki Peninsula, showing the relationship between Japanese roads and mountainous terrain.](Mountains_on_Kusazaki_Peninsula_and_Fukuoka_Prefectural_Road_No.300.jpg)
 
 *Fukuoka Prefectural Road No. 300 near the Kusazaki Peninsula.*
 
@@ -29,6 +29,17 @@ Irohazaka is a famous series of winding mountain roads located in Nikko, Tochigi
 ## Mountain Roads and Touge Culture
 Japanese mountain roads eventually became closely associated with the country's growing automotive enthusiast communities. Their winding layouts, elevation changes, and challenging terrain attracted drivers interested in vehicle handling and performance. During the late twentieth century, mountain-pass driving became an identifiable part of grassroots Japanese car culture. Automotive magazines, racing videos, and popular media helped spread awareness of these roads and the vehicles associated with them. Locations such as Hakone and the mountain roads of Gunma became recognizable among automotive enthusiasts. The popularity of Initial D further introduced fictional versions of these locations to international audiences. However, mountain roads remain public transportation routes, not private racing circuits. Their historical significance and cultural influence should be understood separately from illegal street racing, which creates serious safety risks.
 
+
+## Embedded Image
+
+![Japanese Mountain Road](../assets/Mountains_on_Kusazaki_Peninsula_and_Fukuoka_Prefectural_Road_No.300.jpg)
+
+
+## Additional Resources
+
+### Toyota AE86 Reference Document
+
+![[ae86-reference.pdf]]
 ## Related Categories
 Japanese mountain roads helped shape the history of [[origins-and-history|Touge Racing]] and its development as an automotive subculture.
 
